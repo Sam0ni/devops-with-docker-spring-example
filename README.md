@@ -1,5 +1,7 @@
 # Simple button
 
+This is a clone of https://github.com/docker-hy/material-applications/tree/main/spring-example-project for web deployment in exercise 1.16.
+
 ## How to start
 
 Make sure you have java 8 installed
