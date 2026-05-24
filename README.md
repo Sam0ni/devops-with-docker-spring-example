@@ -2,6 +2,8 @@
 
 This is a clone of https://github.com/docker-hy/material-applications/tree/main/spring-example-project for web deployment in exercise 1.16.
 
+Link to live app on render: https://devops-with-docker-spring-example.onrender.com
+
 ## How to start
 
 Make sure you have java 8 installed
